@@ -6,6 +6,8 @@ from tkinter import ttk, scrolledtext, font
 from collections import defaultdict
 from typing import List, Tuple, Dict, Any
 
+import utils.transport
+import utils.session
 class NextWordPredictor:
     def __init__(self, model_path=None):
         """
